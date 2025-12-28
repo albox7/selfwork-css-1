@@ -1,0 +1,36 @@
+
+body {
+	padding: 2% 4%;
+	font-family: "Inter", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+}
+
+h1, h2, h3, h4 {
+	font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: blueviolet;
+}
+
+.box {
+	height: 200px;
+	background-color: #FBCDBB;
+	border-radius: 10px;
+	margin-block: 20px;
+	transition: all .2s ease-out;
+}
+
+.box:hover {
+	background-color: blueviolet;
+}
+
+.box-img {
+	height: 200px;
+	background-image: url('https://picsum.photos/seed/picsum/1600/1900');
+	background-repeat: no-repeat;
+	background-size: 100%;
+	background-position: 10% 80%;
+	object-fit: contain;
+	border-radius: 10px;
+}
