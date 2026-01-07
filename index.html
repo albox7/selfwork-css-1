@@ -1,32 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Selfwork CSS 1</title>
+	
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
 
 	
-	<head>
-		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title>Selfwork CSS 1</title>
+	<!-- Header -->
+	<header>
+		<nav>
+			<!-- Logo -->
+			<a href="https://aulab.it/">
+				<img class="logo-desktop" src="./img/aulab-logo-CZ5aNHEO.svg" alt="Logo Aulab.it">
+			</a>
 
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+			<!-- Menu -->
+			<ul class="menu">
+				<li>
+					<a href="https://aulab.it/corsi">Corsi</a>
+				</li>
+				<li>
+					<a href="#">Aulab</a>
+				</li>
+				<li>
+					<a href="https://aulab.it/corsi">Guide</a>
+				</li>
+				<li>
+					<a href="https://aulab.it/blog">Blog</a>
+				</li>
+				<li>
+					<a href="https://aulab.it/eventi">Eventi</a>
+				</li>
+				<li>
+					<a href="https://aulab.it/offerte-di-lavoro">Lavora con noi</a>
+				</li>
+				<li>
+					<a href="https://aulab.it/corporate">Sei un'azienda?</a>
+				</li>
+			</ul>
 
-		<link rel="stylesheet" href="./css/style.css">
-	</head>
+			<!-- Hamburger icon -->
+			<div class="hamburger-icon">
+				<img src="./img/hamburger-icon.svg" alt="Icona del menu">
+			</div>
+
+			<!-- Button iscrizione -->
+			<a class="accent-button" href="https://aulab.it/blog#:~:text=SEI%20UN%E2%80%99AZIENDA%3F-,Iscriviti%20ora,-HOME">
+				Iscriviti ora
+				<img src="./img/arrow-right-BnyCzVp7.svg" alt="Icona verso destra">
+			</a>
+		</nav>
+	</header>
 	
-	
-	<body>
 
-		<h1>Page title</h1>
-
-		<p>
-			Lorem, ipsum dolor sit amet consectetur adipisicing, elit. Deserunt inventore suscipit vel odio veniam enim tenetur asperiores veritatis recusandae, consequuntur, officiis tempore, incidunt consequatur sed. Quia, quas. Aut consectetur, unde!
-		</p>
-
-		<div class="box"></div>
-
-		<div class="box-img"></div>
+	<!-- Section Articoli in evidenza -->
+	<section>
 		
-	</body>
+		<h3 class="accent">Articoli in evidenza</h3>
+		<h1>Il nostro blog</h1>
+		
+		<div class="container">	
 
+			<!-- Data analist -->
+			<a class="box" href="https://aulab.it/blog/come-diventare-data-analyst-la-roadmap-da-seguire">
+				<div class="img-container">
+					<img src="./img/database-cover-1.jpg" alt="Illustrazione di Data Analist">
+				</div>
+				<h5 class="accent">
+					9 ottobre 2024
+				</h5>
+				<h3>
+					Come diventare Data Analyst: la roadmap da seguire
+				</h3>
+				<p>
+					La figura del Data Analyst è diventata una delle più ricercate nel mondo aziendale degli ultimi anni. In un contesto in cui i dati sono il nuovo “petrolio” dell’economia digitale, le ...
+				</p>
+			</a>
+
+			<!-- Chat GPT -->
+			<a class="box" href="https://aulab.it/blog/20-task-che-chat-gpt-puo-svolgere-in-pochi-secondi">
+				<div class="img-container">
+					<img src="./img/Chat-gpt-10-prompts-per-web-developer-768x432-1.jpg" alt="Illustrazione di Intelligenza Artificiale">
+				</div>
+				<h5 class="accent">
+					30 settembre 2024
+				</h5>
+				<h3>
+					20 task che Chat GPT può svolgere in pochi secondi
+				</h3>
+				<p>
+					Negli ultimi anni, l’intelligenza artificiale (AI) ha fatto passi da gigante, diventando uno strumento indispensabile per semplificare e velocizzare moltissime attività quotidiane. ...
+				</p>
+			</a>
+
+			<!-- Cybersecurity -->
+			<a class="box" href="https://aulab.it/blog/cose-la-cybersecurity-e-quali-opportunita-offre-in-italia">
+				<div class="img-container">
+					<img src="./img/FREELANCE-DEVELOPER-LE-OPPORTUNITA-PER-I-LIBERI-PROFESSIONISTI-cover.jpg" alt="Illustrazione della Cyber Security">
+				</div>
+				<h5 class="accent">
+					27 maggio 2024
+				</h5>
+				<h3>
+					Cos’è la cybersecurity e quali opportunità offre in italia?
+				</h3>
+				<p>
+					Nell’era digitale in cui viviamo, la sicurezza informatica, meglio nota come cybersecurity, è diventata una priorità fondamentale per individui, aziende e governi. Ne sentiam ...
+				</p>
+			</a>
+
+		</div>	
+	</section>
+
+</body>
 </html>

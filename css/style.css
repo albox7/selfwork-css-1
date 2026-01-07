@@ -1,36 +1,237 @@
 
+/* Valori iniziali  */
+
+:root {
+	--font-family-title: "Archivo Black", sans-serif;
+	--font-family: "Plus Jakarta Sans", sans-serif;
+	--font-mono: "Source Code Pro", monospace;
+	--bg-color-page: #0B0C14;
+	--bg-image-page: url('../img/grid04-DH9I6gw7.webp');
+	--text-color: white;
+	--accent-color: #FFED00;
+	--accent-color-button: #CFB8FC;
+	--accent-color-button-hover: #F9D6C3;
+	--accent-color-hover: #FFF04F;
+	--font-size-accent: 15px;
+}
+
+
 body {
-	padding: 2% 4%;
-	font-family: "Inter", sans-serif;
-	font-optical-sizing: auto;
-	font-weight: 400;
+	font-family: var(--font-family);
+	background: var(--bg-color-page);
+	margin: 0;
+	padding: 0 4% 4% 4%;
+	background-image: var(--bg-image-page);
+	background-size: cover;
+	background-repeat: no-repeat;
+	backdrop-filter: sepia(100%);
 }
 
-h1, h2, h3, h4 {
-	font-family: "Alfa Slab One", serif;
-  font-weight: 400;
-  font-style: normal;
-  color: blueviolet;
+.container {
+	display: flex;
+	gap: 36px;
 }
 
-.box {
-	height: 200px;
-	background-color: #FBCDBB;
-	border-radius: 10px;
-	margin-block: 20px;
+
+
+/* Tipografia  */
+
+p {
+	color: var(--text-color);
+}
+
+h1 {
+	color: #00FFDD;
+	font-family: var(--font-family-title);
+	font-size: 48px;
+	margin: 0 0 64px 0;
+}
+
+h3 {
+	color: #00FFDD;
+	font-family: var(--font-family-title);
+	font-size: 23px;
+	font-weight: 600;
+	margin: 10px 0 0 0;
+}
+
+h3.accent, h5.accent, a.accent {
+	font-family: var(--font-mono);
+	color: var(--accent-color);
+	font-size: var(--font-size-accent);
+	text-transform: uppercase;
+	font-weight: 600;
+	margin: 0;
+}
+
+p {
+	font-size: 16px;
+	line-height: 1.5;
+	margin-top: 12px;
+} 
+
+a, a.accent {
+	text-decoration: none;
+}
+
+
+
+/* Header */
+
+header {
+	padding-top: 20px;
+	margin-bottom: 140px;
+}
+
+header .hamburger-icon {
+	display: none;
+	position: relative;
+	top: 10px;
+	right: -30px;
+}
+
+header nav {
+	display: flex;
+	justify-content: space-between;
+}
+
+header .logo-desktop {
+	width: 109px;
+	height: 32px;
+	padding-top: 5px;
+}
+
+header ul.menu {
+	margin: 0;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+header ul.menu li {
+	color: var(--text-color);
+}
+
+header ul.menu li a {
+	font-size: 14px;
+	letter-spacing: .1rem;
+	font-weight: 600;	
+	padding: 7px 14px 8px 14px;
+	text-transform: uppercase;
+	color: var(--text-color);
+	border-radius: 20px;
 	transition: all .2s ease-out;
 }
 
-.box:hover {
-	background-color: blueviolet;
+header ul.menu li a:hover {
+	background: #3A3B41;
 }
 
-.box-img {
-	height: 200px;
-	background-image: url('https://picsum.photos/seed/picsum/1600/1900');
-	background-repeat: no-repeat;
-	background-size: 100%;
-	background-position: 10% 80%;
-	object-fit: contain;
-	border-radius: 10px;
+header .accent-button {
+	background: var(--accent-color-button);
+	color: black;
+	border-radius: 40px;
+	padding: 12px 24px 16px 24px;
+	font-weight: 600;
+	transition: all .2s ease-out;
 }
+
+header .accent-button:hover {
+	background: var(--accent-color-button-hover);
+}
+
+header .accent-button > img {
+	width: 22px;
+	height: auto;
+	margin-left: 8px;
+}
+
+
+
+/* Gestione immagini */
+
+.img-container {
+	display: flex;
+	overflow: hidden;
+	border-radius: 10px;
+	margin-bottom: 16px;
+	height: 230px;
+}
+
+a.box > .img-container img {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+	transition: all .2s ease-out;
+}
+
+a.box:hover > .img-container img {
+	transform: scale(1.05);
+}
+
+
+
+/* Gestione hover */
+
+a.box:hover::after {
+	display: flex;
+	justify-content: flex-end;
+	font-family: var(--font-mono);
+	color: var(--accent-color);
+	font-size: var(--font-size-accent);
+	font-weight: 400;
+	text-transform: uppercase;
+	content: 'leggi tutto';
+}
+
+
+
+/* Media query */
+
+@media screen and (max-width: 1024px) {
+
+	.container {
+		display: block;
+	}
+
+	a.box::after {
+		display: flex;
+		justify-content: flex-end;
+		font-family: var(--font-mono);
+		color: var(--accent-color);
+		font-size: var(--font-size-accent);
+		font-weight: 400;
+		text-transform: uppercase;
+		content: 'leggi tutto';
+		margin-bottom: 60px;
+	}
+
+}
+
+@media screen and (max-width: 1190px) {
+
+	header ul.menu {
+		display: none;
+		flex-direction: column;
+	}
+
+	header .accent-button {
+		display: none;
+	}
+
+	header .hamburger-icon {
+		display: block;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
